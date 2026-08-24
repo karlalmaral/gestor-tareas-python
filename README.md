@@ -19,5 +19,5 @@ python3 main.py
 
 ## Autora
 
-Karla Almaral# gestor-tareas-python
-Proyecto para practicar control de versiones con Git y GitHub.
+Karla Almaral
+
